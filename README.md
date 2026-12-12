@@ -1,7 +1,19 @@
 # TaskFlow
 
+![Java 21](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot 4.2](https://img.shields.io/badge/Spring%20Boot-4.2-6DB33F?logo=springboot&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![Spec Kit](https://img.shields.io/badge/Spec--Driven-Spec%20Kit-blueviolet)
+
 Aplicação Web simples para gerenciamento pessoal de tarefas: cadastrar, listar, concluir e excluir
 tarefas, com indicadores de total, pendentes e concluídas.
+
+## Capturas de tela
+
+| Desktop | Celular (390 px) |
+|---------|------------------|
+| <img src="docs/screenshots/desktop.png" alt="TaskFlow no desktop: indicadores, formulário e lista de tarefas pendentes e concluídas" width="520"> | <img src="docs/screenshots/mobile.png" alt="TaskFlow em tela de celular" width="260"> |
 
 - **Backend**: Java 21, Spring Boot 4 (Web MVC, Data JPA, Bean Validation), H2 em memória, Maven.
 - **Frontend**: React, Vite, JavaScript, Axios e CSS simples.
@@ -69,4 +81,5 @@ Erros seguem o formato `application/problem+json` (RFC 9457). Contrato completo 
 backend/    API REST (controller, service, repository, entity, dto, exception, config)
 frontend/   Interface React (pages, components, services)
 specs/      Especificação, plano, contratos e tarefas (Spec Kit)
+docs/       Capturas de tela
 ```
